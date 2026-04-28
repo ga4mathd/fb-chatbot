@@ -1,0 +1,12 @@
+.env
+*.log
+__pycache__/
+*.pyc
+conversations.json
+conversations.json.lock
+conversations.json.tmp
+logs/
+node_modules/
+kaizen_history.json
+*.db
+report_*.txt

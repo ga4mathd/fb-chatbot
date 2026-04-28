@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_telegram_telegram__reply",
+      "Read(//home/claude/**)",
+      "Bash(crontab -l)",
+      "Bash(tmux list-sessions *)",
+      "Bash(python3 *)",
+      "Bash(bash -n /home/claude/restart_claude.sh)",
+      "Bash(ps -o pid,cmd -p 310160 3766977 3309893)",
+      "Bash(ps auxf *)",
+      "Read(//usr/local/bin/**)"
+    ]
+  }
+}
